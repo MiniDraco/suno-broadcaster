@@ -1,0 +1,13 @@
+{
+  "token": "PUT_YOUR_ALT_ACCOUNT_TOKEN_HERE",
+
+  "message": "🎵 New track just dropped — would love your ears on it:",
+  "link": "https://suno.com/song/REPLACE-WITH-YOUR-SONG-ID",
+
+  "delay_seconds": [10, 30],
+
+  "targets": [
+    { "label": "EXAMPLE Suno Server #share-your-songs", "channel_id": "000000000000000000" },
+    { "label": "EXAMPLE AI Music #your-links",          "channel_id": "000000000000000000" }
+  ]
+}
